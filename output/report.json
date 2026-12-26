@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T06:08:06.741844+00:00",
+  "generated_at": "2026-12-26T13:22:40.303189+00:00",
   "channels": [
     {
       "id": "m3u-9a68ecbd58739644",
@@ -445,7 +445,7 @@
         "GLOBO SP FHD"
       ],
       "status": "mapped",
-      "programmes": 100,
+      "programmes": 92,
       "source": "https://raw.githubusercontent.com/limaalef/BrazilTVEPG/main/claro.xml",
       "source_id": "GLOBO SP"
     },
@@ -1265,7 +1265,7 @@
         "XXX • XY MAX TV HD"
       ],
       "status": "mapped",
-      "programmes": 165,
+      "programmes": 156,
       "source": "https://raw.githubusercontent.com/limaalef/BrazilTVEPG/main/claro.xml",
       "source_id": "CNT HD"
     },
@@ -1449,7 +1449,7 @@
         "ESPN 3 SD"
       ],
       "status": "mapped",
-      "programmes": 128,
+      "programmes": 129,
       "source": "generated/meuguia.xml",
       "source_id": "meuguia-ES3"
     },
@@ -1512,7 +1512,7 @@
         "GE tv SD"
       ],
       "status": "mapped",
-      "programmes": 53,
+      "programmes": 50,
       "source": "https://raw.githubusercontent.com/limaalef/BrazilTVEPG/main/claro.xml",
       "source_id": "GE TV HD"
     },
@@ -1630,7 +1630,7 @@
         "Combate SD"
       ],
       "status": "mapped",
-      "programmes": 84,
+      "programmes": 82,
       "source": "generated/meuguia.xml",
       "source_id": "meuguia-135"
     },
@@ -1651,7 +1651,7 @@
         "RECORD SÃO PAULO HD"
       ],
       "status": "mapped",
-      "programmes": 99,
+      "programmes": 90,
       "source": "https://raw.githubusercontent.com/limaalef/BrazilTVEPG/main/claro.xml",
       "source_id": "RECORD - Sao Paulo"
     },
@@ -2384,7 +2384,7 @@
         "FUEL TV (1080P)"
       ],
       "status": "mapped",
-      "programmes": 166,
+      "programmes": 153,
       "source": "https://raw.githubusercontent.com/limaalef/BrazilTVEPG/main/claro.xml",
       "source_id": "FUEL TV HD"
     },
@@ -4193,7 +4193,7 @@
         "CANAL DO BOI SD"
       ],
       "status": "mapped",
-      "programmes": 158,
+      "programmes": 144,
       "source": "https://raw.githubusercontent.com/limaalef/BrazilTVEPG/main/claro.xml",
       "source_id": "CANAL DO BOI"
     },
@@ -4204,7 +4204,7 @@
         "CULTURA HD"
       ],
       "status": "mapped",
-      "programmes": 227,
+      "programmes": 214,
       "source": "https://raw.githubusercontent.com/limaalef/BrazilTVEPG/main/claro.xml",
       "source_id": "CULTURA HD"
     },
@@ -4263,7 +4263,7 @@
         "CNN BRASIL FHD"
       ],
       "status": "mapped",
-      "programmes": 36,
+      "programmes": 30,
       "source": "https://raw.githubusercontent.com/limaalef/BrazilTVEPG/main/claro.xml",
       "source_id": "CNN BRASIL"
     },
@@ -4324,7 +4324,7 @@
         "REDE GOSPEL HD"
       ],
       "status": "mapped",
-      "programmes": 105,
+      "programmes": 96,
       "source": "https://raw.githubusercontent.com/limaalef/BrazilTVEPG/main/claro.xml",
       "source_id": "REDE GOSPEL"
     },
@@ -4372,7 +4372,7 @@
         "TV PAI ETERNO HD"
       ],
       "status": "mapped",
-      "programmes": 165,
+      "programmes": 157,
       "source": "https://raw.githubusercontent.com/limaalef/BrazilTVEPG/main/claro.xml",
       "source_id": "TV Pai Eterno HD"
     },
@@ -4528,7 +4528,7 @@
         "WARNER CHANNEL SD"
       ],
       "status": "mapped",
-      "programmes": 176,
+      "programmes": 171,
       "source": "https://raw.githubusercontent.com/limaalef/BrazilTVEPG/main/claro.xml",
       "source_id": "WARNER CHANNEL"
     },
@@ -4738,7 +4738,7 @@
         "CURTA! HD"
       ],
       "status": "mapped",
-      "programmes": 107,
+      "programmes": 102,
       "source": "https://raw.githubusercontent.com/limaalef/BrazilTVEPG/main/claro.xml",
       "source_id": "CURTA"
     },
@@ -5544,7 +5544,7 @@
     {
       "url": "generated/meuguia.xml",
       "status": "ok",
-      "usable_programmes": 1311
+      "usable_programmes": 1310
     },
     {
       "url": "generated/vivo.xml",
@@ -5559,7 +5559,7 @@
     {
       "url": "generated/prime.xml",
       "status": "ok",
-      "usable_programmes": 21
+      "usable_programmes": 17
     },
     {
       "url": "https://raw.githubusercontent.com/limaalef/BrazilTVEPG/main/epg.xml",
@@ -5574,7 +5574,7 @@
     {
       "url": "https://raw.githubusercontent.com/limaalef/BrazilTVEPG/main/claro.xml",
       "status": "ok",
-      "usable_programmes": 23871
+      "usable_programmes": 22340
     },
     {
       "url": "https://raw.githubusercontent.com/limaalef/BrazilTVEPG/main/vivoplay.xml",
@@ -5592,7 +5592,7 @@
       "error_type": "HTTPError"
     }
   ],
-  "programmes": 7856,
+  "programmes": 7753,
   "mapped_channels": 103,
   "scrapers": [
     {
@@ -5613,14 +5613,14 @@
       "provider": "prime",
       "status": "ok",
       "channels": 2,
-      "programmes": 21,
+      "programmes": 17,
       "failed_channel_requests": 0
     },
     {
       "provider": "meuguia",
       "status": "ok",
       "channels": 10,
-      "programmes": 1311,
+      "programmes": 1310,
       "failed_channel_requests": 0
     }
   ]
