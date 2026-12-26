@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T13:22:40.303189+00:00",
+  "generated_at": "2026-12-26T22:00:12.614229+00:00",
   "channels": [
     {
       "id": "m3u-9a68ecbd58739644",
@@ -445,7 +445,7 @@
         "GLOBO SP FHD"
       ],
       "status": "mapped",
-      "programmes": 92,
+      "programmes": 97,
       "source": "https://raw.githubusercontent.com/limaalef/BrazilTVEPG/main/claro.xml",
       "source_id": "GLOBO SP"
     },
@@ -911,7 +911,7 @@
         "DISCOVERY CHANNEL SD"
       ],
       "status": "mapped",
-      "programmes": 52,
+      "programmes": 44,
       "source": "generated/claro.xml",
       "source_id": "claro-421"
     },
@@ -979,7 +979,7 @@
         "GLOBOPLAY NOVELAS SD"
       ],
       "status": "mapped",
-      "programmes": 58,
+      "programmes": 50,
       "source": "generated/vivo.xml",
       "source_id": "vivo-lch677"
     },
@@ -992,7 +992,7 @@
         "GNT SD"
       ],
       "status": "mapped",
-      "programmes": 63,
+      "programmes": 55,
       "source": "generated/vivo.xml",
       "source_id": "vivo-lch214"
     },
@@ -1011,7 +1011,7 @@
         "JOVEM PAN NEWS HD"
       ],
       "status": "mapped",
-      "programmes": 29,
+      "programmes": 24,
       "source": "generated/vivo.xml",
       "source_id": "vivo-lch5573"
     },
@@ -1120,7 +1120,7 @@
         "TNT SERIES SD"
       ],
       "status": "mapped",
-      "programmes": 69,
+      "programmes": 57,
       "source": "generated/vivo.xml",
       "source_id": "vivo-lch2793"
     },
@@ -1132,7 +1132,7 @@
         "UNIVERSAL TV SD"
       ],
       "status": "mapped",
-      "programmes": 58,
+      "programmes": 49,
       "source": "generated/vivo.xml",
       "source_id": "vivo-lch936"
     },
@@ -1265,7 +1265,7 @@
         "XXX • XY MAX TV HD"
       ],
       "status": "mapped",
-      "programmes": 156,
+      "programmes": 179,
       "source": "https://raw.githubusercontent.com/limaalef/BrazilTVEPG/main/claro.xml",
       "source_id": "CNT HD"
     },
@@ -1333,7 +1333,7 @@
         "TNT NOVELAS SD"
       ],
       "status": "mapped",
-      "programmes": 62,
+      "programmes": 54,
       "source": "generated/vivo.xml",
       "source_id": "vivo-lch653"
     },
@@ -1353,7 +1353,7 @@
         "Telecine Action SD"
       ],
       "status": "mapped",
-      "programmes": 27,
+      "programmes": 23,
       "source": "generated/vivo.xml",
       "source_id": "vivo-lch111"
     },
@@ -1365,7 +1365,7 @@
         "Telecine Cult SD"
       ],
       "status": "mapped",
-      "programmes": 26,
+      "programmes": 22,
       "source": "generated/vivo.xml",
       "source_id": "vivo-lch218"
     },
@@ -1377,7 +1377,7 @@
         "Telecine Fun SD"
       ],
       "status": "mapped",
-      "programmes": 30,
+      "programmes": 26,
       "source": "generated/vivo.xml",
       "source_id": "vivo-lch155"
     },
@@ -1389,7 +1389,7 @@
         "Telecine Pipoca SD"
       ],
       "status": "mapped",
-      "programmes": 28,
+      "programmes": 24,
       "source": "generated/vivo.xml",
       "source_id": "vivo-lch112"
     },
@@ -1401,7 +1401,7 @@
         "Telecine Premium SD"
       ],
       "status": "mapped",
-      "programmes": 27,
+      "programmes": 24,
       "source": "generated/claro.xml",
       "source_id": "claro-473"
     },
@@ -1413,7 +1413,7 @@
         "Telecine Touch SD"
       ],
       "status": "mapped",
-      "programmes": 27,
+      "programmes": 23,
       "source": "generated/vivo.xml",
       "source_id": "vivo-lch154"
     },
@@ -1437,7 +1437,7 @@
         "ESPN 2 SD"
       ],
       "status": "mapped",
-      "programmes": 122,
+      "programmes": 125,
       "source": "generated/meuguia.xml",
       "source_id": "meuguia-ES2"
     },
@@ -1449,7 +1449,7 @@
         "ESPN 3 SD"
       ],
       "status": "mapped",
-      "programmes": 129,
+      "programmes": 128,
       "source": "generated/meuguia.xml",
       "source_id": "meuguia-ES3"
     },
@@ -1461,7 +1461,7 @@
         "ESPN 4 SD"
       ],
       "status": "mapped",
-      "programmes": 117,
+      "programmes": 119,
       "source": "generated/meuguia.xml",
       "source_id": "meuguia-ES4"
     },
@@ -1473,7 +1473,7 @@
         "ESPN 5 SD"
       ],
       "status": "mapped",
-      "programmes": 108,
+      "programmes": 107,
       "source": "generated/meuguia.xml",
       "source_id": "meuguia-ES5"
     },
@@ -1485,7 +1485,7 @@
         "ESPN 6 SD"
       ],
       "status": "mapped",
-      "programmes": 28,
+      "programmes": 23,
       "source": "generated/vivo.xml",
       "source_id": "vivo-lch3545"
     },
@@ -1500,7 +1500,7 @@
         "FISH TV SD"
       ],
       "status": "mapped",
-      "programmes": 78,
+      "programmes": 65,
       "source": "generated/vivo.xml",
       "source_id": "vivo-lch3379"
     },
@@ -1512,7 +1512,7 @@
         "GE tv SD"
       ],
       "status": "mapped",
-      "programmes": 50,
+      "programmes": 54,
       "source": "https://raw.githubusercontent.com/limaalef/BrazilTVEPG/main/claro.xml",
       "source_id": "GE TV HD"
     },
@@ -1524,7 +1524,7 @@
         "X SPORTS SD"
       ],
       "status": "mapped",
-      "programmes": 32,
+      "programmes": 27,
       "source": "generated/vivo.xml",
       "source_id": "vivo-lch7179"
     },
@@ -1610,7 +1610,7 @@
         "Sportv 3 SD"
       ],
       "status": "mapped",
-      "programmes": 88,
+      "programmes": 87,
       "source": "generated/meuguia.xml",
       "source_id": "meuguia-SP3"
     },
@@ -1630,7 +1630,7 @@
         "Combate SD"
       ],
       "status": "mapped",
-      "programmes": 82,
+      "programmes": 83,
       "source": "generated/meuguia.xml",
       "source_id": "meuguia-135"
     },
@@ -1640,7 +1640,7 @@
         "Nsports FHD"
       ],
       "status": "mapped",
-      "programmes": 32,
+      "programmes": 47,
       "source": "generated/vivo.xml",
       "source_id": "vivo-lch6995"
     },
@@ -1651,7 +1651,7 @@
         "RECORD SÃO PAULO HD"
       ],
       "status": "mapped",
-      "programmes": 90,
+      "programmes": 104,
       "source": "https://raw.githubusercontent.com/limaalef/BrazilTVEPG/main/claro.xml",
       "source_id": "RECORD - Sao Paulo"
     },
@@ -1865,7 +1865,7 @@
         "PREMIERE CLUBES SD"
       ],
       "status": "mapped",
-      "programmes": 279,
+      "programmes": 280,
       "source": "generated/meuguia.xml",
       "source_id": "meuguia-121"
     },
@@ -1877,7 +1877,7 @@
         "PREMIERE 2 SD"
       ],
       "status": "mapped",
-      "programmes": 7,
+      "programmes": 6,
       "source": "generated/vivo.xml",
       "source_id": "vivo-lch142"
     },
@@ -1889,7 +1889,7 @@
         "PREMIERE 3 SD"
       ],
       "status": "mapped",
-      "programmes": 7,
+      "programmes": 6,
       "source": "generated/vivo.xml",
       "source_id": "vivo-lch937"
     },
@@ -1901,7 +1901,7 @@
         "PREMIERE 4 SD"
       ],
       "status": "mapped",
-      "programmes": 7,
+      "programmes": 6,
       "source": "generated/vivo.xml",
       "source_id": "vivo-lch1995"
     },
@@ -1913,7 +1913,7 @@
         "PREMIERE 5 SD"
       ],
       "status": "mapped",
-      "programmes": 7,
+      "programmes": 6,
       "source": "generated/vivo.xml",
       "source_id": "vivo-lch1996"
     },
@@ -1925,7 +1925,7 @@
         "PREMIERE 6 SD"
       ],
       "status": "mapped",
-      "programmes": 10,
+      "programmes": 9,
       "source": "generated/vivo.xml",
       "source_id": "vivo-lch2440"
     },
@@ -1937,7 +1937,7 @@
         "PREMIERE 7 SD"
       ],
       "status": "mapped",
-      "programmes": 8,
+      "programmes": 7,
       "source": "generated/vivo.xml",
       "source_id": "vivo-lch2441"
     },
@@ -1949,7 +1949,7 @@
         "PREMIERE 8 SD"
       ],
       "status": "mapped",
-      "programmes": 7,
+      "programmes": 6,
       "source": "generated/vivo.xml",
       "source_id": "vivo-lch2439"
     },
@@ -2384,7 +2384,7 @@
         "FUEL TV (1080P)"
       ],
       "status": "mapped",
-      "programmes": 153,
+      "programmes": 181,
       "source": "https://raw.githubusercontent.com/limaalef/BrazilTVEPG/main/claro.xml",
       "source_id": "FUEL TV HD"
     },
@@ -2473,8 +2473,10 @@
       "names": [
         "TV MANÁ BRASIL (1080P)"
       ],
-      "status": "no_programming",
-      "programmes": 0
+      "status": "mapped",
+      "programmes": 250,
+      "source": "https://raw.githubusercontent.com/limaalef/BrazilTVEPG/main/vivoplay.xml",
+      "source_id": "TV Brasil HD"
     },
     {
       "id": "m3u-2bad678a99db9714",
@@ -2863,7 +2865,7 @@
         "FUTURA SD"
       ],
       "status": "mapped",
-      "programmes": 121,
+      "programmes": 100,
       "source": "generated/vivo.xml",
       "source_id": "vivo-lch2889"
     },
@@ -3622,7 +3624,7 @@
         "CINEMAX HD"
       ],
       "status": "mapped",
-      "programmes": 35,
+      "programmes": 27,
       "source": "generated/vivo.xml",
       "source_id": "vivo-lch932"
     },
@@ -4193,7 +4195,7 @@
         "CANAL DO BOI SD"
       ],
       "status": "mapped",
-      "programmes": 144,
+      "programmes": 173,
       "source": "https://raw.githubusercontent.com/limaalef/BrazilTVEPG/main/claro.xml",
       "source_id": "CANAL DO BOI"
     },
@@ -4204,7 +4206,7 @@
         "CULTURA HD"
       ],
       "status": "mapped",
-      "programmes": 214,
+      "programmes": 269,
       "source": "https://raw.githubusercontent.com/limaalef/BrazilTVEPG/main/claro.xml",
       "source_id": "CULTURA HD"
     },
@@ -4213,8 +4215,10 @@
       "names": [
         "REDE TV HD"
       ],
-      "status": "ambiguous",
-      "programmes": 0
+      "status": "mapped",
+      "programmes": 93,
+      "source": "https://raw.githubusercontent.com/limaalef/BrazilTVEPG/main/vivoplay.xml",
+      "source_id": "RedeTV! HD"
     },
     {
       "id": "Terra Viva SD",
@@ -4222,7 +4226,7 @@
         "TERRA VIVA"
       ],
       "status": "mapped",
-      "programmes": 51,
+      "programmes": 40,
       "source": "generated/vivo.xml",
       "source_id": "vivo-lch5553"
     },
@@ -4232,7 +4236,7 @@
         "AGRO +"
       ],
       "status": "mapped",
-      "programmes": 47,
+      "programmes": 36,
       "source": "generated/vivo.xml",
       "source_id": "vivo-lch4104"
     },
@@ -4242,7 +4246,7 @@
         "CANAL RURAL"
       ],
       "status": "mapped",
-      "programmes": 42,
+      "programmes": 36,
       "source": "generated/vivo.xml",
       "source_id": "vivo-lch6284"
     },
@@ -4252,7 +4256,7 @@
         "BAND NEWS HD"
       ],
       "status": "mapped",
-      "programmes": 63,
+      "programmes": 53,
       "source": "generated/vivo.xml",
       "source_id": "vivo-lch2795"
     },
@@ -4263,7 +4267,7 @@
         "CNN BRASIL FHD"
       ],
       "status": "mapped",
-      "programmes": 30,
+      "programmes": 108,
       "source": "https://raw.githubusercontent.com/limaalef/BrazilTVEPG/main/claro.xml",
       "source_id": "CNN BRASIL"
     },
@@ -4282,7 +4286,7 @@
         "GLOBO NEWS FHD"
       ],
       "status": "mapped",
-      "programmes": 43,
+      "programmes": 57,
       "source": "generated/vivo.xml",
       "source_id": "vivo-lch213"
     },
@@ -4293,7 +4297,7 @@
         "RECORD NEWS SD"
       ],
       "status": "mapped",
-      "programmes": 54,
+      "programmes": 45,
       "source": "generated/vivo.xml",
       "source_id": "vivo-lch2091"
     },
@@ -4304,7 +4308,7 @@
         "CANÇÃO NOVA HD"
       ],
       "status": "mapped",
-      "programmes": 71,
+      "programmes": 61,
       "source": "generated/vivo.xml",
       "source_id": "vivo-lch3652"
     },
@@ -4314,7 +4318,7 @@
         "TV NOVO TEMPO HD"
       ],
       "status": "mapped",
-      "programmes": 91,
+      "programmes": 71,
       "source": "generated/vivo.xml",
       "source_id": "vivo-lch5554"
     },
@@ -4324,7 +4328,7 @@
         "REDE GOSPEL HD"
       ],
       "status": "mapped",
-      "programmes": 96,
+      "programmes": 110,
       "source": "https://raw.githubusercontent.com/limaalef/BrazilTVEPG/main/claro.xml",
       "source_id": "REDE GOSPEL"
     },
@@ -4342,7 +4346,7 @@
         "REDE VIDA"
       ],
       "status": "mapped",
-      "programmes": 74,
+      "programmes": 59,
       "source": "generated/vivo.xml",
       "source_id": "vivo-lch3546"
     },
@@ -4352,7 +4356,7 @@
         "TV APARECIDA"
       ],
       "status": "mapped",
-      "programmes": 52,
+      "programmes": 47,
       "source": "generated/vivo.xml",
       "source_id": "vivo-lch3648"
     },
@@ -4362,7 +4366,7 @@
         "TV EVANGELIZAR HD"
       ],
       "status": "mapped",
-      "programmes": 62,
+      "programmes": 52,
       "source": "generated/vivo.xml",
       "source_id": "vivo-lch7185"
     },
@@ -4372,7 +4376,7 @@
         "TV PAI ETERNO HD"
       ],
       "status": "mapped",
-      "programmes": 157,
+      "programmes": 180,
       "source": "https://raw.githubusercontent.com/limaalef/BrazilTVEPG/main/claro.xml",
       "source_id": "TV Pai Eterno HD"
     },
@@ -4391,7 +4395,7 @@
         "A&E SD"
       ],
       "status": "mapped",
-      "programmes": 88,
+      "programmes": 74,
       "source": "generated/vivo.xml",
       "source_id": "vivo-lch150"
     },
@@ -4402,7 +4406,7 @@
         "AMC SD"
       ],
       "status": "mapped",
-      "programmes": 36,
+      "programmes": 29,
       "source": "generated/vivo.xml",
       "source_id": "vivo-lch5580"
     },
@@ -4413,7 +4417,7 @@
         "AXN SD"
       ],
       "status": "mapped",
-      "programmes": 57,
+      "programmes": 49,
       "source": "generated/vivo.xml",
       "source_id": "vivo-lch158"
     },
@@ -4425,7 +4429,7 @@
         "CANAL BRASIL SD"
       ],
       "status": "mapped",
-      "programmes": 66,
+      "programmes": 62,
       "source": "generated/vivo.xml",
       "source_id": "vivo-lch929"
     },
@@ -4437,7 +4441,7 @@
         "LIFETIME HD"
       ],
       "status": "mapped",
-      "programmes": 36,
+      "programmes": 30,
       "source": "generated/vivo.xml",
       "source_id": "vivo-lch2055"
     },
@@ -4449,7 +4453,7 @@
         "MEGAPIX SD"
       ],
       "status": "mapped",
-      "programmes": 25,
+      "programmes": 22,
       "source": "generated/vivo.xml",
       "source_id": "vivo-lch79"
     },
@@ -4460,7 +4464,7 @@
         "SPACE SD"
       ],
       "status": "mapped",
-      "programmes": 45,
+      "programmes": 38,
       "source": "generated/vivo.xml",
       "source_id": "vivo-lch108"
     },
@@ -4471,7 +4475,7 @@
         "STUDIO UNIVERSAL SD"
       ],
       "status": "mapped",
-      "programmes": 35,
+      "programmes": 29,
       "source": "generated/vivo.xml",
       "source_id": "vivo-lch2080"
     },
@@ -4482,7 +4486,7 @@
         "TNT SD"
       ],
       "status": "mapped",
-      "programmes": 53,
+      "programmes": 44,
       "source": "generated/vivo.xml",
       "source_id": "vivo-lch126"
     },
@@ -4493,7 +4497,7 @@
         "UNIVERSAL PREMIERE SD"
       ],
       "status": "mapped",
-      "programmes": 68,
+      "programmes": 58,
       "source": "generated/vivo.xml",
       "source_id": "vivo-lch7062"
     },
@@ -4504,7 +4508,7 @@
         "UNIVERSAL REALITY SD"
       ],
       "status": "mapped",
-      "programmes": 64,
+      "programmes": 54,
       "source": "generated/vivo.xml",
       "source_id": "vivo-lch7063"
     },
@@ -4517,7 +4521,7 @@
         "FOOD NETWORK SD"
       ],
       "status": "mapped",
-      "programmes": 95,
+      "programmes": 85,
       "source": "generated/vivo.xml",
       "source_id": "vivo-lch3874"
     },
@@ -4528,7 +4532,7 @@
         "WARNER CHANNEL SD"
       ],
       "status": "mapped",
-      "programmes": 171,
+      "programmes": 194,
       "source": "https://raw.githubusercontent.com/limaalef/BrazilTVEPG/main/claro.xml",
       "source_id": "WARNER CHANNEL"
     },
@@ -4538,7 +4542,7 @@
         "TCM"
       ],
       "status": "mapped",
-      "programmes": 34,
+      "programmes": 27,
       "source": "generated/vivo.xml",
       "source_id": "vivo-lch7142"
     },
@@ -4550,7 +4554,7 @@
         "HBO SD"
       ],
       "status": "mapped",
-      "programmes": 26,
+      "programmes": 22,
       "source": "generated/vivo.xml",
       "source_id": "vivo-lch182"
     },
@@ -4562,7 +4566,7 @@
         "HBO 2 SD"
       ],
       "status": "mapped",
-      "programmes": 27,
+      "programmes": 23,
       "source": "generated/vivo.xml",
       "source_id": "vivo-lch459"
     },
@@ -4574,7 +4578,7 @@
         "HBO FAMILY SD"
       ],
       "status": "mapped",
-      "programmes": 32,
+      "programmes": 26,
       "source": "generated/vivo.xml",
       "source_id": "vivo-lch460"
     },
@@ -4586,7 +4590,7 @@
         "HBO MUNDI SD"
       ],
       "status": "mapped",
-      "programmes": 25,
+      "programmes": 21,
       "source": "generated/vivo.xml",
       "source_id": "vivo-lch933"
     },
@@ -4598,7 +4602,7 @@
         "HBO POP SD"
       ],
       "status": "mapped",
-      "programmes": 31,
+      "programmes": 25,
       "source": "generated/vivo.xml",
       "source_id": "vivo-lch76"
     },
@@ -4610,7 +4614,7 @@
         "HBO PLUS SD"
       ],
       "status": "mapped",
-      "programmes": 25,
+      "programmes": 20,
       "source": "generated/vivo.xml",
       "source_id": "vivo-lch462"
     },
@@ -4622,7 +4626,7 @@
         "HBO SIGNATURE SD"
       ],
       "status": "mapped",
-      "programmes": 37,
+      "programmes": 33,
       "source": "generated/vivo.xml",
       "source_id": "vivo-lch461"
     },
@@ -4634,7 +4638,7 @@
         "HBO XTREME SD"
       ],
       "status": "mapped",
-      "programmes": 25,
+      "programmes": 21,
       "source": "generated/vivo.xml",
       "source_id": "vivo-lch7141"
     },
@@ -4654,7 +4658,7 @@
         "CARTOONITO SD"
       ],
       "status": "mapped",
-      "programmes": 330,
+      "programmes": 272,
       "source": "generated/vivo.xml",
       "source_id": "vivo-lch2794"
     },
@@ -4665,7 +4669,7 @@
         "DISCOVERY KIDS SD"
       ],
       "status": "mapped",
-      "programmes": 221,
+      "programmes": 184,
       "source": "generated/vivo.xml",
       "source_id": "vivo-lch770"
     },
@@ -4676,7 +4680,7 @@
         "GLOOB FHD"
       ],
       "status": "mapped",
-      "programmes": 139,
+      "programmes": 112,
       "source": "generated/vivo.xml",
       "source_id": "vivo-lch147"
     },
@@ -4688,7 +4692,7 @@
         "GLOOBINHO HD"
       ],
       "status": "mapped",
-      "programmes": 396,
+      "programmes": 343,
       "source": "generated/vivo.xml",
       "source_id": "vivo-lch3872"
     },
@@ -4715,7 +4719,7 @@
         "ARTE1 HD"
       ],
       "status": "mapped",
-      "programmes": 55,
+      "programmes": 47,
       "source": "generated/vivo.xml",
       "source_id": "vivo-lch2792"
     },
@@ -4727,7 +4731,7 @@
         "ADULT SWIM SD"
       ],
       "status": "mapped",
-      "programmes": 122,
+      "programmes": 103,
       "source": "generated/vivo.xml",
       "source_id": "vivo-lch128"
     },
@@ -4738,7 +4742,7 @@
         "CURTA! HD"
       ],
       "status": "mapped",
-      "programmes": 102,
+      "programmes": 128,
       "source": "https://raw.githubusercontent.com/limaalef/BrazilTVEPG/main/claro.xml",
       "source_id": "CURTA"
     },
@@ -4758,7 +4762,7 @@
         "DOGTV FHD"
       ],
       "status": "mapped",
-      "programmes": 50,
+      "programmes": 42,
       "source": "generated/vivo.xml",
       "source_id": "vivo-lch3811"
     },
@@ -4768,7 +4772,7 @@
         "DOGTV HD"
       ],
       "status": "mapped",
-      "programmes": 50,
+      "programmes": 42,
       "source": "generated/vivo.xml",
       "source_id": "vivo-lch3811"
     },
@@ -4778,7 +4782,7 @@
         "DOGTV SD"
       ],
       "status": "mapped",
-      "programmes": 50,
+      "programmes": 42,
       "source": "generated/vivo.xml",
       "source_id": "vivo-lch3811"
     },
@@ -4789,7 +4793,7 @@
         "E! HD"
       ],
       "status": "mapped",
-      "programmes": 55,
+      "programmes": 46,
       "source": "generated/vivo.xml",
       "source_id": "vivo-lch2073"
     },
@@ -4801,7 +4805,7 @@
         "MODO VIAGEM SD"
       ],
       "status": "mapped",
-      "programmes": 105,
+      "programmes": 89,
       "source": "generated/vivo.xml",
       "source_id": "vivo-lch56"
     },
@@ -4813,7 +4817,7 @@
         "TLC SD"
       ],
       "status": "mapped",
-      "programmes": 76,
+      "programmes": 64,
       "source": "generated/vivo.xml",
       "source_id": "vivo-lch1252"
     },
@@ -4833,7 +4837,7 @@
         "TV5 MONDE FHD"
       ],
       "status": "mapped",
-      "programmes": 92,
+      "programmes": 84,
       "source": "generated/vivo.xml",
       "source_id": "vivo-lch2104"
     },
@@ -4843,7 +4847,7 @@
         "TV5 MONDE HD"
       ],
       "status": "mapped",
-      "programmes": 92,
+      "programmes": 84,
       "source": "generated/vivo.xml",
       "source_id": "vivo-lch2104"
     },
@@ -4853,7 +4857,7 @@
         "TV5 MONDE SD"
       ],
       "status": "mapped",
-      "programmes": 92,
+      "programmes": 84,
       "source": "generated/vivo.xml",
       "source_id": "vivo-lch2104"
     },
@@ -4875,7 +4879,7 @@
         "ANIMAL PLANET SD"
       ],
       "status": "mapped",
-      "programmes": 68,
+      "programmes": 59,
       "source": "generated/vivo.xml",
       "source_id": "vivo-lch2199"
     },
@@ -4907,7 +4911,7 @@
         "HGTV SD"
       ],
       "status": "mapped",
-      "programmes": 90,
+      "programmes": 77,
       "source": "generated/vivo.xml",
       "source_id": "vivo-lch3960"
     },
@@ -4919,7 +4923,7 @@
         "ID SD"
       ],
       "status": "mapped",
-      "programmes": 67,
+      "programmes": 57,
       "source": "generated/vivo.xml",
       "source_id": "vivo-lch772"
     },
@@ -4931,7 +4935,7 @@
         "DISCOVERY SCIENCE SD"
       ],
       "status": "mapped",
-      "programmes": 62,
+      "programmes": 53,
       "source": "generated/vivo.xml",
       "source_id": "vivo-lch3286"
     },
@@ -4943,7 +4947,7 @@
         "DISCOVERY THEATER SD"
       ],
       "status": "mapped",
-      "programmes": 60,
+      "programmes": 51,
       "source": "generated/vivo.xml",
       "source_id": "vivo-lch39"
     },
@@ -4955,7 +4959,7 @@
         "DISCOVERY TURBO SD"
       ],
       "status": "mapped",
-      "programmes": 69,
+      "programmes": 59,
       "source": "generated/vivo.xml",
       "source_id": "vivo-lch1253"
     },
@@ -4967,7 +4971,7 @@
         "DISCOVERY WORLD SD"
       ],
       "status": "mapped",
-      "programmes": 104,
+      "programmes": 89,
       "source": "generated/vivo.xml",
       "source_id": "vivo-lch1242"
     },
@@ -5525,7 +5529,7 @@
         "ESPN SD"
       ],
       "status": "mapped",
-      "programmes": 132,
+      "programmes": 133,
       "source": "generated/meuguia.xml",
       "source_id": "meuguia-ESP"
     },
@@ -5535,7 +5539,7 @@
         "GAZETA HD"
       ],
       "status": "mapped",
-      "programmes": 28,
+      "programmes": 24,
       "source": "generated/claro.xml",
       "source_id": "claro-1292"
     }
@@ -5544,22 +5548,22 @@
     {
       "url": "generated/meuguia.xml",
       "status": "ok",
-      "usable_programmes": 1310
+      "usable_programmes": 1315
     },
     {
       "url": "generated/vivo.xml",
       "status": "ok",
-      "usable_programmes": 5251
+      "usable_programmes": 4497
     },
     {
       "url": "generated/claro.xml",
       "status": "ok",
-      "usable_programmes": 8522
+      "usable_programmes": 7355
     },
     {
       "url": "generated/prime.xml",
       "status": "ok",
-      "usable_programmes": 17
+      "usable_programmes": 16
     },
     {
       "url": "https://raw.githubusercontent.com/limaalef/BrazilTVEPG/main/epg.xml",
@@ -5574,12 +5578,12 @@
     {
       "url": "https://raw.githubusercontent.com/limaalef/BrazilTVEPG/main/claro.xml",
       "status": "ok",
-      "usable_programmes": 22340
+      "usable_programmes": 26098
     },
     {
       "url": "https://raw.githubusercontent.com/limaalef/BrazilTVEPG/main/vivoplay.xml",
       "status": "ok",
-      "usable_programmes": 0
+      "usable_programmes": 26462
     },
     {
       "url": "https://raw.githubusercontent.com/iptv-com/epg/main/guides/brazil.xml",
@@ -5592,8 +5596,8 @@
       "error_type": "HTTPError"
     }
   ],
-  "programmes": 7753,
-  "mapped_channels": 103,
+  "programmes": 7701,
+  "mapped_channels": 105,
   "scrapers": [
     {
       "provider": "claro",
@@ -5606,21 +5610,21 @@
       "provider": "vivo",
       "status": "ok",
       "channels": 101,
-      "programmes": 5251,
+      "programmes": 5286,
       "failed_channel_requests": 0
     },
     {
       "provider": "prime",
       "status": "ok",
       "channels": 2,
-      "programmes": 17,
+      "programmes": 16,
       "failed_channel_requests": 0
     },
     {
       "provider": "meuguia",
       "status": "ok",
       "channels": 10,
-      "programmes": 1310,
+      "programmes": 1315,
       "failed_channel_requests": 0
     }
   ]
